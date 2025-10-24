@@ -223,13 +223,16 @@ function drawObstacles() {
       updateScore();
     }
 
-    // Check collision
+    // Check collision (including ears which stick out 10px above head)
     const stellaY = stella.isDucking ? duckY : stella.y;
+    const stellaTopY = stella.isDucking ? duckY - 5 : stella.y - 10; // Account for ears
+    const stellaBottomY = stellaY + stella.height;
+
     if (
       obstacle.x < stella.x + stella.width &&
       obstacle.x + obstacle.width > stella.x &&
-      obstacle.y < stellaY + stella.height &&
-      obstacle.y + obstacle.height > stellaY
+      obstacle.y < stellaBottomY &&
+      obstacle.y + obstacle.height > stellaTopY
     ) {
       gameOver();
     }
