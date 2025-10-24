@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MamanEmpires</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="container">
+        <!-- Logo and Title -->
+        <div class="header">
+          <div class="logo">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="45" fill="none" stroke="#00ff00" stroke-width="2" opacity="0.3" />
+              <circle cx="50" cy="50" r="35" fill="none" stroke="#00ff00" stroke-width="1" opacity="0.5" />
+              <text x="50" y="68" font-family="Orbitron, monospace" font-size="50" font-weight="900" fill="#00ff00" text-anchor="middle">M</text>
+            </svg>
+          </div>
+          <h1>MAMANEMPIRES</h1>
+          <p class="tagline">DIGITAL DOMINION</p>
+        </div>
+
+        <!-- Game Container -->
+        <div class="game-container">
+          <h2>⚡ STELLA'S ADVENTURE</h2>
+          <p class="game-instructions">SPACE/UP TO JUMP • DOWN TO DUCK • TAP TOP/BOTTOM</p>
+          <canvas id="gameCanvas"></canvas>
+          <div class="game-info">
+            <div class="score">SCORE: <span id="score">0</span></div>
+            <div class="high-score">HIGH: <span id="highScore">0</span></div>
+          </div>
+          <button id="startBtn" class="start-btn">START GAME</button>
+          <div id="gameOver" class="game-over hidden">
+            <h3>GAME OVER</h3>
+            <p>SCORE: <span id="finalScore">0</span></p>
+            <button id="restartBtn" class="restart-btn">RESTART</button>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+          <p>© 2025 MAMANEMPIRES</p>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
